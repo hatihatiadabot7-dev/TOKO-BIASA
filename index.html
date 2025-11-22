@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Toko Online + Animasi Scroll</title>
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* Animasi standar */
+    .scroll-animate {
+      opacity: 0;
+      transform: translateY(25px);
+      transition: all 0.7s ease-out;
+    }
+
+    .scroll-animate.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Produk */
+    .product-card {
+      opacity: 0;
+      transform: translateY(35px) scale(0.95);
+      transition: all 0.8s ease-out;
+    }
+
+    .product-card.show {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  </style>
+</head>
+
+<body class="antialiased bg-gray-100 text-gray-800">
+
+  <!-- HEADER -->
+  <header class="max-w-4xl mx-auto px-6 py-10">
+    <h1 class="text-3xl font-bold mb-2">Demo Animasi Scroll</h1>
+    <p class="text-gray-600">
+      Scroll ke bawah untuk melihat animasi yang jaraknya pas (tidak jauh, tidak dempetan).
+    </p>
+  </header>
+
+  <!-- MAIN -->
+  <main class="max-w-4xl mx-auto px-6 space-y-12">
+
+    <!-- Elemen 1 -->
+    <section class="bg-white p-6 rounded-xl shadow scroll-animate">
+      <h2 class="text-xl font-semibold mb-2 form-check">FORSTYLEE</h2>
+      <p class="text-gray-600">semua barang ada di sini</p>
+    </section>
+
+    <!-- Elemen 2 -->
+    <section class="bg-white p-6 rounded-xl shadow scroll-animate">
+      <h2 class="text-xl font-semibold mb-2">Jualan Online</h2>
+      <p class="text-gray-600">Tidak terlalu jauh dan tidak terlalu dekat.</p>
+    </section>
+
+    <!-- Elemen 3 (gambar) -->
+    <section class="bg-white p-6 rounded-xl shadow scroll-animate">
+      <h2 class="text-xl font-semibold mb-3">Contoh Gambar</h2>
+      <img src="b.jpg" class="w-full rounded-lg shadow" />
+    </section>
+
+  </main>
+
+  <!-- PRODUK -->
+  <section class="max-w-6xl mx-auto px-6 mt-14">
+    <h2 class="text-2xl font-bold mb-6">Produk Terbaru</h2>
+
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6">
+
+      <!-- PRODUK 1 -->
+      <div class="product-card bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+        <img src="https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/109/MTA-182666386/realme_realme_15_pro_5g_ram_12gb_-_rom_512gb_full01_p6z7vu8t.jpg" class="rounded mb-3">
+        <h3 class="font-semibold">Produk 1</h3>
+        <p class="text-sm text-gray-500 mb-1">Deskripsi singkat</p>
+        <p class="font-bold text-green-600 mb-2">Rp 120.000</p>
+        <button class="w-full bg-blue-600 text-white py-2 rounded-lg">Beli</button>
+      </div>
+
+      <!-- PRODUK 2 -->
+      <div class="product-card bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+        <img src="https://areioutdoorgear.co.id/wp-content/uploads/2023/02/areioutdoorgear_20250306_67c961a966797.webp" class="rounded mb-3">
+        <h3 class="font-semibold">Produk 2</h3>
+        <p class="text-sm text-gray-500 mb-1">Deskripsi singkat</p>
+        <p class="font-bold text-green-600 mb-2">Rp 85.000</p>
+        <button class="w-full bg-blue-600 text-white py-2 rounded-lg">Beli</button>
+      </div>
+
+      <!-- PRODUK 3 -->
+      <div class="product-card bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+        <img src="https://d1yutv2xslo29o.cloudfront.net/product/variant/media/web/910003797_BLACK_1_5339.webp" class="rounded mb-3">
+        <h3 class="font-semibold">Produk 3</h3>
+        <p class="text-sm text-gray-500 mb-1">Deskripsi singkat</p>
+        <p class="font-bold text-green-600 mb-2">Rp 150.000</p>
+        <button class="w-full bg-blue-600 text-white py-2 rounded-lg">Beli</button>
+      </div>
+
+      <!-- PRODUK 4 -->
+      <div class="product-card bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+        <img src="https://www.footstepfootwear.com/wp-content/uploads/2023/10/2-1.jpg" class="rounded mb-3">
+        <h3 class="font-semibold">Produk 4</h3>
+        <p class="text-sm text-gray-500 mb-1">Deskripsi singkat</p>
+        <p class="font-bold text-green-600 mb-2">Rp 99.000</p>
+        <button class="w-full bg-blue-600 text-white py-2 rounded-lg">Beli</button>
+      </div>
+
+      <!-- PRODUK 5 -->
+      <div class="product-card bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+        <img src="https://www.footstepfootwear.com/wp-content/uploads/2023/10/2-1.jpg" class="rounded mb-3">
+        <h3 class="font-semibold">Produk 5</h3>
+        <p class="text-sm text-gray-500 mb-1">Deskripsi singkat</p>
+        <p class="font-bold text-green-600 mb-2">Rp 99.000</p>
+        <button class="w-full bg-blue-600 text-white py-2 rounded-lg">Beli</button>
+      </div>
+
+      <!-- PRODUK 6 -->
+      <div class="product-card bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+        <img src="https://www.footstepfootwear.com/wp-content/uploads/2023/10/2-1.jpg" class="rounded mb-3">
+        <h3 class="font-semibold">Produk 6</h3>
+        <p class="text-sm text-gray-500 mb-1">Deskripsi singkat</p>
+        <p class="font-bold text-green-600 mb-2">Rp 99.000</p>
+        <button class="w-full bg-blue-600 text-white py-2 rounded-lg">Beli</button>
+      </div>
+
+      <!-- PRODUK  -->
+      <div class="product-card bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+        <img src="https://www.footstepfootwear.com/wp-content/uploads/2023/10/2-1.jpg" class="rounded mb-3">
+        <h3 class="font-semibold">Produk 7</h3>
+        <p class="text-sm text-gray-500 mb-1">Deskripsi singkat</p>
+        <p class="font-bold text-green-600 mb-2">Rp 99.000</p>
+        <button class="w-full bg-blue-600 text-white py-2 rounded-lg">Beli</button>
+      </div>
+
+      <!-- PRODUK 6 -->
+      <div class="product-card bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+        <img src="https://www.footstepfootwear.com/wp-content/uploads/2023/10/2-1.jpg" class="rounded mb-3">
+        <h3 class="font-semibold">Produk 8</h3>
+        <p class="text-sm text-gray-500 mb-1">Deskripsi singkat</p>
+        <p class="font-bold text-green-600 mb-2">Rp 99.000</p>
+        <button class="w-full bg-blue-600 text-white py-2 rounded-lg">Beli</button>
+      </div>
+
+      <!-- PRODUK 7 -->
+      <div class="product-card bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+        <img src="https://www.footstepfootwear.com/wp-content/uploads/2023/10/2-1.jpg" class="rounded mb-3">
+        <h3 class="font-semibold">Produk 9</h3>
+        <p class="text-sm text-gray-500 mb-1">Deskripsi singkat</p>
+        <p class="font-bold text-green-600 mb-2">Rp 99.000</p>
+        <button class="w-full bg-blue-600 text-white py-2 rounded-lg">Beli</button>
+      </div>
+
+      <!-- PRODUK 8 -->
+      <div class="product-card bg-white p-4 rounded-xl shadow hover:shadow-lg transition">
+        <img src="https://www.footstepfootwear.com/wp-content/uploads/2023/10/2-1.jpg" class="rounded mb-3">
+        <h3 class="font-semibold">Produk 10</h3>
+        <p class="text-sm text-gray-500 mb-1">Deskripsi singkat</p>
+        <p class="font-bold text-green-600 mb-2">Rp 99.000</p>
+        <button class="w-full bg-blue-600 text-white py-2 rounded-lg">Beli</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SCRIPT -->
+  <script>
+    const animateElems = document.querySelectorAll('.scroll-animate, .product-card');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry, index) => {
+        if (entry.isIntersecting) {
+          entry.target.style.transitionDelay = `${index * 0.12}s`;
+          entry.target.classList.add('show');
+        }
+      });
+    }, { root: null, rootMargin: "0px 0px -10% 0px" });
+
+    animateElems.forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
